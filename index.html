@@ -166,9 +166,9 @@ header.solid{background:rgba(235,227,212,.86);backdrop-filter:blur(14px) saturat
 .kc.kmore{background:transparent;border-style:dashed;color:#bfe3df;padding-left:10px}
 .kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
 .ki{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--sand2)}
-.ki span{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--ocean);color:#7fd1cc}
+.ki>span{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--ocean);color:#7fd1cc}
 .ki svg{width:22px;height:22px}.ki p{margin:0;font-size:14.5px;line-height:1.35}
-.kout{display:flex;flex-wrap:wrap;gap:8px}.kout span{font-size:14px;padding:7px 12px;border-radius:999px;border:1.5px dashed rgba(13,42,48,.25);color:var(--mute)}
+.kout{display:flex;flex-wrap:wrap;gap:8px}.kout>span{font-size:14px;padding:7px 12px;border-radius:999px;border:1.5px dashed rgba(13,42,48,.25);color:var(--mute)}
 .safe{display:flex;gap:8px;align-items:center;margin:0 0 14px;font-size:13px;color:#bfe3df}
 .safe svg{flex:none;width:18px;height:18px;color:#5ff0b0}
 .f-safe{margin:2px 0 0;align-items:flex-start;color:#a9c4c0;font-size:13.5px;line-height:1.45}.f-safe svg{margin-top:1px}
@@ -533,7 +533,7 @@ const camps=[
   text:'Серф-трип на яхте от спота к споту. Маршрут и даты соберём под вашу компанию.',plan:[T('Маршрут и формат')],inc:[T('Что входит')],out:['Перелёт']}
 ];
 const plain=s=>s.replace(/<[^>]+>/g,'');
-const kicon=t=>{t=plain(t).toLowerCase();return /апарт|прожив|жиль|вилл|отел/.test(t)?'home':/завтрак|питан/.test(t)?'food':/видео|съёмк|дрон/.test(t)?'video':/скейт/.test(t)?'skate':/йог|растяж/.test(t)?'yoga':/доск|цинк|лайкр|аренда волны/.test(t)?'board':/трансфер|паром|лодк/.test(t)?'move':/виз/.test(t)?'doc':/лекци|теори/.test(t)?'talk':/серф|тренир|сесси/.test(t)?'surf':'plus'};
+const kicon=t=>{if(/class="todo"/.test(t))return'plus';t=plain(t).toLowerCase();return /апарт|прожив|жиль|вилл|отел/.test(t)?'home':/завтрак|питан/.test(t)?'food':/видео|съёмк|дрон/.test(t)?'video':/скейт/.test(t)?'skate':/йог|растяж/.test(t)?'yoga':/доск|цинк|лайкр|аренда волны/.test(t)?'board':/трансфер|паром|лодк/.test(t)?'move':/виз/.test(t)?'doc':/лекци|теори/.test(t)?'talk':/серф|тренир|сесси/.test(t)?'surf':'plus'};
 const kchips=c=>{if(!c.key.length)return`<div class="inc"><span class="kc todo">что входит — уточнить</span></div>`;const more=c.inc.length-c.key.length;return`<div class="inc">${c.key.map(([i,t])=>`<span class="kc"><svg><use href="#k-${i}"/></svg>${t}</span>`).join('')}${more>0?`<span class="kc kmore">+ ещё ${more}</span>`:''}</div>`};
 const daysTo=d=>Math.ceil((new Date(d+'T00:00:00+08:00')-Date.now())/864e5);
 const cdLabel=c=>{if(!c.start)return'';const n=daysTo(c.start);return n>0?`<span class="pill cd">старт через ${n} дн.</span>`:''};
