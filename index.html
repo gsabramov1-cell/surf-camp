@@ -160,6 +160,13 @@ header.solid{background:rgba(235,227,212,.86);backdrop-filter:blur(14px) saturat
 .camp ul{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;font-size:14px}
 .camp li{display:flex;gap:8px;align-items:center}
 .camp li svg{flex:none;width:20px;height:20px;color:#7fd1cc}
+.safe{display:flex;gap:8px;align-items:center;margin:0 0 14px;font-size:13px;color:#bfe3df}
+.safe svg{flex:none;width:18px;height:18px;color:#5ff0b0}
+.f-safe{margin:2px 0 0;align-items:flex-start;color:#a9c4c0;font-size:13.5px;line-height:1.45}.f-safe svg{margin-top:1px}
+.safebox{display:flex;gap:14px;align-items:flex-start;margin-top:22px;padding:16px 18px;border-radius:18px;background:rgba(47,163,163,.12);border:1px solid rgba(47,163,163,.4)}
+.safebox svg{flex:none;width:28px;height:28px;color:var(--teal)}
+.safebox b{display:block;font:700 15px Unbounded,sans-serif;margin-bottom:4px}
+.safebox span{color:var(--mute);font-size:15px;line-height:1.5}
 .camp .foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2)}
 .camp .price{font-family:Unbounded,sans-serif;font-size:22px;white-space:nowrap}
 .camp .price small{font:500 12px Manrope;opacity:.7;display:block}
@@ -261,6 +268,7 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s7-7.5 7-13a7 7 0 1 0-14 0c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.6"/></symbol>
  <symbol id="i-ppl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="8" cy="8" r="3.2"/><circle cx="17" cy="8" r="3.2"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6M13 14.6c1-.4 2.4-.6 4-.6 3.3 0 5 2.5 5 6"/></symbol>
  <symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 15c3-4 6-4 9 0s6 4 11-1M2 19c3-2 6-2 9 0s6 2 11-1"/></symbol>
+ <symbol id="i-safe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
  <symbol id="logo" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M3 20c4-9 11-12 16-9 3 2 2 7-2 7-3 0-3-4 0-5"/><path d="M3 26c4-2 7-2 10 0s7 2 10 0 5-2 6-1"/></symbol>
 </svg>
 
@@ -383,7 +391,7 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
  <ol class="steps">
   <li class="rv" style="--d:0s"><span class="n">1</span><b>Напиши нам</b><span>Оставь заявку ниже или напиши в Telegram или WhatsApp.</span></li>
   <li class="rv" style="--d:.08s"><span class="n">2</span><b>Выбери формат</b><span>Подскажем кэмп и пакет под твой уровень катания.</span></li>
-  <li class="rv" style="--d:.16s"><span class="n">3</span><b>Внеси 50%</b><span>После предоплаты место в группе закреплено за тобой.</span></li>
+  <li class="rv" style="--d:.16s"><span class="n">3</span><b>Внеси 50%</b><span>Место в группе твоё. Если планы поменяются, предоплату вернём за вычетом жилья.</span></li>
   <li class="rv" style="--d:.24s"><span class="n">4</span><b>Купи билеты</b><span>Перелёт в стоимость не входит — дальше встречаемся у океана.</span></li>
  </ol>
  <div class="faq">
@@ -416,6 +424,7 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
   </div>
   <div class="f"><textarea id="fm" name="msg" placeholder=" "></textarea><label for="fm">Пара слов о себе (необязательно)</label></div>
   <button class="btn" type="submit">Отправить заявку <span class="ar">→</span></button>
+  <p class="safe f-safe"><svg><use href="#i-safe"/></svg><span>Заявка ни к чему не обязывает. Место закрепляется предоплатой 50%, при отмене вернём её за вычетом стоимости жилья.</span></p>
   <div id="sent" role="status"><b>Готово!</b> <span class="todo">Это демо: заявка никуда не ушла. При размещении на хостинге подключим отправку в Telegram-бот или на почту.</span><br><button type="button" id="copy">Скопировать текст заявки</button></div>
  </form>
 </div></section>
@@ -511,6 +520,7 @@ list.innerHTML=camps.map(c=>`<article class="camp" data-f="${c.f.join(' ')} all"
  <h3>${c.title}</h3><p class="dates mono">${c.dates}</p>
  <p class="hook">${c.hook}</p>
  <ul>${ic('cal',c.days)}${ic('pin',c.place)}${ic('ppl',c.group)}${ic('wave',c.level)}</ul>
+ <p class="safe"><svg><use href="#i-safe"/></svg><span>Бронь — 50%. При отмене вернём, кроме стоимости жилья</span></p>
  <div class="foot"><span class="price">${c.price}</span><button class="more" type="button" data-id="${c.id}">Программа</button></div></article>`).join('');
 list.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)openCamp(b.dataset.id)});
 if(HOVER&&!RM)$$('.camp').forEach(el=>{
@@ -529,7 +539,7 @@ function openCamp(id){const c=camps.find(x=>x.id===id);
  <h4>Программа</h4><ol>${li(c.plan)}</ol>
  <div class="cols"><div><h4>Входит</h4><ul>${li(c.inc)}</ul></div><div><h4>Отдельно</h4><ul>${li(c.out)}</ul></div></div>
  ${c.note?`<p style="color:var(--mute);font-size:15px;margin-top:18px">${c.note}</p>`:''}
- <p style="color:var(--mute);font-size:15px">Чтобы забронировать место, внеси предоплату 50%. Если не сможешь поехать, вернём её за вычетом стоимости жилья.</p>
+ <div class="safebox"><svg><use href="#i-safe"/></svg><div><b>Бронируй спокойно</b><span>Чтобы закрепить место, достаточно предоплаты 50%. Если планы поменяются, вернём её за вычетом стоимости уже забронированного жилья.</span></div></div>
  <a class="btn" href="#contact" data-pick="${c.id}" style="margin-top:10px">Хочу на этот кэмп <span class="ar">→</span></a></div>`;
  dlg.showModal()}
 dlg.addEventListener('click',e=>{const p=e.target.closest('[data-pick]');if(p){$('#ft').value=plain(camps.find(c=>c.id===p.dataset.pick).title);dlg.close()}
