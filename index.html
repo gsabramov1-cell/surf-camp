@@ -59,8 +59,9 @@ header.solid{background:rgba(235,227,212,.86);backdrop-filter:blur(14px) saturat
 @media(max-width:900px){.nav nav{display:none;position:absolute;left:12px;right:12px;top:100%;background:var(--sand2);flex-direction:column;padding:10px;border-radius:18px;box-shadow:0 20px 50px -20px rgba(0,0,0,.4)}.nav nav.open{display:flex}.nav nav a{padding:14px}.burger{display:block}.nav .btn{display:none}}
 /* обложка */
 .hero{position:relative;min-height:min(100svh,900px);margin-top:-68px;display:grid;align-items:center;color:#fff;overflow:hidden;background:var(--ocean)}
-.hero .bg{position:absolute;inset:-8% 0 0;background:url(img/sea.jpg) 50% 65%/cover;will-change:transform;filter:saturate(.85)}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,42,48,.55),rgba(13,42,48,.15) 40%,rgba(13,42,48,.55));z-index:1}
+.hero .bg{position:absolute;inset:-8% 0 0;background:url(img/a-2195.jpg) 62% 55%/cover;will-change:transform;filter:saturate(.85)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,30,34,.82) 0%,rgba(9,30,34,.55) 38%,rgba(9,30,34,.05) 70%),linear-gradient(180deg,rgba(13,42,48,.45),transparent 30%,transparent 75%,rgba(13,42,48,.5));z-index:1}
+@media(max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(9,30,34,.6),rgba(9,30,34,.45) 50%,rgba(9,30,34,.75))}}
 .hero .wrap{width:100%;z-index:2;padding:130px max(5vw,18px) 190px}
 .chip{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22)}
 .dot{width:8px;height:8px;border-radius:50%;background:#5ff0b0;box-shadow:0 0 0 0 rgba(95,240,176,.7);animation:ping 2s infinite}
@@ -160,6 +161,7 @@ header.solid{background:rgba(235,227,212,.86);backdrop-filter:blur(14px) saturat
 .grid button{display:block;width:100%;margin:0 0 10px;padding:0;border:0;border-radius:16px;overflow:hidden;cursor:zoom-in;position:relative;break-inside:avoid;background:#cfc6b6}
 .grid img{width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
 .grid button:hover img{transform:scale(1.06)}
+.grid .extra{display:none}.grid.open .extra{display:block}
 .grid .lb{position:absolute;left:10px;bottom:10px;font:600 12px Manrope;background:rgba(13,42,48,.75);color:#fff;padding:5px 10px;border-radius:999px;backdrop-filter:blur(6px)}
 #lightbox{width:min(1100px,96vw);background:transparent;max-height:96dvh;overflow:visible}
 #lightbox img{max-height:84dvh;width:auto;margin:0 auto;border-radius:14px;aspect-ratio:auto}
@@ -208,6 +210,7 @@ form .btn{justify-content:center;min-height:60px;font-size:16px}
 .direct a,.direct div{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 20px;border-radius:18px;background:var(--ocean2);text-decoration:none;border:1px solid #1e4d56;transition:border-color .2s,transform .2s}
 .direct a:hover{border-color:var(--teal);transform:translateX(4px)}
 .direct small{display:block;font-size:12px;color:#8fb3ae}
+#contact{background:linear-gradient(rgba(13,42,48,.9),rgba(13,42,48,.94)),url(img/a-5479.jpg) 50% 40%/cover}
 footer{background:#09201f;color:#a9c4c0;padding:56px max(5vw,18px) 30px;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 footer a{text-decoration:none}footer a:hover{color:#fff}
@@ -249,7 +252,7 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
 </div></header>
 
 <section class="hero" id="top">
- <div class="bg" id="heroBg" role="img" aria-label="Океан и серферы на лайнапе"></div>
+ <div class="bg" id="heroBg" role="img" aria-label="Группа кэмпа на пляже после сессии"></div>
  <div class="wrap">
   <span class="chip mono"><span class="dot"></span><span>Сейчас на Бали <span id="clock">--:--</span></span></span>
   <h1 aria-label="Серф-кэмпы"><span class="line" data-split>Серф-</span><span class="line" data-split>кэмпы</span></h1>
@@ -269,7 +272,7 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
  <div class="rv" style="position:relative">
   <div class="stack3">
    <figure class="pol a" style="margin:0"><img src="img/team.jpg" alt="Сергей и Лолита"><figcaption>Сергей и Лолита</figcaption></figure>
-   <figure class="pol b" style="margin:0"><img src="img/sergey.jpg" alt="Сергей с доской"><figcaption>тренер</figcaption></figure>
+   <figure class="pol b" style="margin:0"><img src="img/a-2214.jpg" alt="Сергей с доской у вейвпула"><figcaption>тренер</figcaption></figure>
   </div>
   <span class="note" style="left:2%;top:-30px">это мы ↘</span>
  </div>
@@ -327,8 +330,8 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
 <section class="band" id="moments"><div class="wrap">
  <p class="kick rv">/ моменты</p>
  <h2 class="rv">Кадры с кэмпов</h2>
- <p class="todo rv" style="font-size:15px;display:inline-block;padding:4px 8px">Пока стоят фото из презентаций, их нужно заменить кадрами с кэмпов из папки заказчика.</p>
  <div class="grid" id="grid"></div>
+ <div style="text-align:center;margin-top:26px"><button class="btn ghost" type="button" id="moreBtn">Показать ещё фото</button></div>
 </div></section>
 
 <section class="band" id="reviews" style="padding-top:0"><div class="wrap">
@@ -405,12 +408,12 @@ const camps=[
   text:'Новый год на вилле над океаном, дикие пляжи Ломбока, черепахи на Гили и серф-интенсив в бухте Герупук.',
   plan:['26–27 декабря — прилёт на Бали. 27-го знакомимся и обсуждаем планы','28 декабря — ночью выезжаем к парому на Ломбок, дорога около 5 часов','29 декабря — 2 января — Экас: дом на скале с бассейном и видом на спот. Серфинг, йога и Новый год на вилле','2–4 января — Гили: острова без машин, прозрачная вода, черепахи и закаты','4–7 января — серф-интенсив в бухте Герупук с видеоразборами','8 января — возвращение на Бали'],
   inc:['6 серф-сессий с видеосъёмкой','6 свободных серф-сессий с тренером','3 занятия серф-скейтом, 3 занятия йогой','2 съёмки с дрона, 4 съёмки на камеру','Видеоразборы, лекции и практика на суше','Проживание и завтраки','Паром Бали – Ломбок – Гили – Ломбок – Бали','Лодка до спотов'],out:['Перелёт до Бали','Обеды и ужины']},
- {id:'hainan',hook:'Вейвпул Perfect Swell в столице китайского серфинга.',img:'hainan.jpg',tag:'Вейвпул',title:'Хайнань',dates:'даты под запрос',open:1,m:[0,11],f:['zero','pool'],days:'9 дней',place:'Ваньнин, Китай',group:'от 3 человек',level:'можно с нуля',price:'от $2 500',
+ {id:'hainan',hook:'Вейвпул Perfect Swell в столице китайского серфинга.',img:'a-2216.jpg',tag:'Вейвпул',title:'Хайнань',dates:'даты под запрос',open:1,m:[0,11],f:['zero','pool'],days:'9 дней',place:'Ваньнин, Китай',group:'от 3 человек',level:'можно с нуля',price:'от $2 500',
   text:'Вейвпул Perfect Swell в Ваньнине — столице китайского серфинга. Волну настраивают под твой уровень, поэтому сюда можно приехать с нуля.',
   plan:['6 тренировок в бассейне с левыми и правыми волнами: одна волна — один райдер','4 тренировки на серф-скейте','Свободный серфинг в море','Растяжка и лекции каждый день'],
   inc:['Проживание и завтраки','6 серф-тренировок в бассейне','4 тренировки на серф-скейте','Доска, цинк, лайкра','Видео и разбор каждой сессии','Аудиосопровождение через наушник','Растяжка, подводящие упражнения и лекции'],out:['Перелёт','Обеды и ужины','Дополнительное занятие: $130'],
   note:'$2 500 — при проживании в отеле в 20 минутах пешком от комплекса, $2 800 — в отеле на территории комплекса с видом на бассейн. Цены указаны за одноместное размещение.'},
- {id:'korea',hook:'Вейвпул с 15–20 волнами за сессию и Сеул в дни отдыха.',img:'korea.jpg',tag:'Explore Seoul',title:'Южная Корея',dates:'май и сентябрь 2027',open:1,m:[6.05,6.95,10.05,10.95],f:['zero','pool'],days:'10 дней',place:'Сеул',group:'3–6 человек',level:'можно с нуля',price:'от $2 150',
+ {id:'korea',hook:'Вейвпул с 15–20 волнами за сессию и Сеул в дни отдыха.',img:'a-9324.jpg',tag:'Explore Seoul',title:'Южная Корея',dates:'май и сентябрь 2027',open:1,m:[6.05,6.95,10.05,10.95],f:['zero','pool'],days:'10 дней',place:'Сеул',group:'3–6 человек',level:'можно с нуля',price:'от $2 150',
   text:'Вейвпул с волной под любой уровень: 15–20 волн за сессию, и каждая только твоя. А в дни отдыха — Сеул: дворцы, ханоки, Сонсу-дон, рынки и кофейни.',
   plan:['День 1 — приезд, заселение и первый поход в местный маркет','Дни 2, 3, 5, 6, 8, 9 — растяжка, серф-скейт, серф на волне и видеоразбор','Дни 4 и 7 — исторический Сеул, шопинг и гастрономия','День 10 — отъезд'],
   inc:['Новые апартаменты с кухней в 5 минутах пешком от места тренировок','«Базовый» ($2 150): 6 серф-тренировок','«Спортивный» ($2 850): 12 серф-тренировок','6 тренировок на серф-скейте и растяжка','Съёмка и видеоразбор всех тренировок','Доска и аренда волны','Трансфер из аэропорта и обратно','Оформление визы'],out:['Перелёт','Питание','Дополнительные тренировки — можно докупить на месте']},
@@ -497,8 +500,9 @@ dlg.addEventListener('click',e=>{const p=e.target.closest('[data-pick]');if(p){$
  if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
 
 /* моменты + лайтбокс */
-const photos=[['korea-past-1','Сеул'],['hainan-pool','Хайнань, вейвпул'],['m-gili-beach','Гили'],['korea-past-2','Сеул'],['surfskate','Серф-скейт'],['m-sergey-pool','Хайнань'],['korea-past-3','Корея, вейвпул'],['group','Разминка'],['m-market','Сеул'],['m-infinity','Ломбок, Экас'],['m-rain','Сеул'],['m-gili-street','Гили'],['korea-pool','Корея, вейвпул'],['m-palace','Кёнбоккун'],['m-villa','Гили'],['lombok','Ломбок']];
-$('#grid').innerHTML=photos.map((p,i)=>`<button type="button" data-i="${i}" class="rv" style="--d:${(i%4)*.06}s"><img src="img/${p[0]}.jpg" alt="${p[1]}" loading="lazy"><span class="lb">${p[1]}</span></button>`).join('');
+const photos=[['a-2188','Команда'],['a-9324','Сеул'],['a-2216','Хайнань, вейвпул'],['a-5469','На сессию'],['a-2198','Урок на берегу'],['a-1663','Сеул, ханбок'],['a-2181','Видеоразбор'],['a-4123','Вечерняя сессия'],['a-2484','Серф-скейт'],['a-9350','Сеул'],['a-5479','Йога'],['a-2171','Закат'],['a-2214','Хайнань'],['a-5468','Роуд-трип'],['a-2165','Вечер с командой'],['a-9326','Сеул'],['a-5478','Доски'],['a-2219','Видеоразбор'],['a-5384','Съёмка'],['a-4124','На берегу'],['a-5229','Сеул'],['a-5372','По дороге к споту'],['a-2166','Вечер с командой'],['a-9322','Сеул'],['a-5449','Утро'],['a-2163','Караоке'],['a-9337','Сеул']];
+$('#grid').innerHTML=photos.map((p,i)=>`<button type="button" data-i="${i}" class="rv${i>11?' extra':''}" style="--d:${(i%4)*.06}s"><img src="img/${p[0]}.jpg" alt="${p[1]}" loading="lazy"><span class="lb">${p[1]}</span></button>`).join('');
+$('#moreBtn').textContent=`Показать ещё ${photos.length-12} фото`;$('#moreBtn').onclick=e=>{$('#grid').classList.add('open');$$('#grid .extra').forEach(x=>x.classList.add('in'));e.target.parentNode.remove()};
 const lb=$('#lightbox');let cur=0;const show=i=>{cur=(i+photos.length)%photos.length;$('#lbImg').src=`img/${photos[cur][0]}.jpg`;$('#lbImg').alt=photos[cur][1];$('#lbCap').textContent=`${photos[cur][1]} · ${cur+1} / ${photos.length}`};
 $('#grid').addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(+b.dataset.i);lb.showModal()}});
 $('#lbP').onclick=()=>show(cur-1);$('#lbN').onclick=()=>show(cur+1);
