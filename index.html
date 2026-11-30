@@ -175,6 +175,22 @@ header.solid{background:rgba(235,227,212,.86);backdrop-filter:blur(14px) saturat
 .camp .phl{position:absolute;top:24%;left:0;right:0;text-align:center;font:600 26px Caveat,cursive;color:#7fd1cc}
 @media(max-width:400px){.camp ul{grid-template-columns:1fr}}
 /* почему */
+.who{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-auto-rows:auto;gap:18px;margin-top:34px}
+.wc{background:var(--sand2);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.wc:hover{transform:translateY(-6px);box-shadow:0 24px 50px -30px rgba(13,42,48,.5)}
+.wc img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.wc:hover img{transform:scale(1.04)}
+.wc .wt{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.wc h3{font-size:21px}.wc p{margin:0;color:var(--mute);font-size:15.5px}
+.wc .wl{margin-top:auto;align-self:flex-start;background:none;border:0;padding:8px 0;min-height:44px;font:700 15px Manrope,sans-serif;color:var(--coral);cursor:pointer}
+.wc .wl:hover{text-decoration:underline}
+.wc.big{grid-row:span 2;background:var(--ocean);color:var(--foam)}
+.wc.big img{aspect-ratio:auto;flex:1;min-height:260px}
+.wc.big .wt{flex:none}
+.wc.big h3{font-size:clamp(26px,2.6vw,34px)}.wc.big p{color:#bfd6d2;font-size:16.5px}
+.wc.big .pill{align-self:flex-start;background:var(--coral);color:#1a0d08;border:0}
+@media(max-width:960px){.who{grid-template-columns:1fr 1fr}.wc.big{grid-column:1/-1;grid-row:auto}.wc.big img{min-height:0;aspect-ratio:16/9;flex:none}}
+@media(max-width:560px){.who{grid-template-columns:minmax(0,1fr)}}
 .why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
 .why div{background:var(--ocean2);border:1px solid #1e4d56;border-radius:22px;padding:26px 22px;transition:transform .4s,border-color .4s}
 .why div:hover{transform:translateY(-6px);border-color:var(--teal)}
@@ -369,6 +385,34 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
   <div class="rv" style="--d:.24s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="16" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M4 40c0-7 5-12 12-12s12 5 12 12M24 34c2-4 5-6 8-6 7 0 12 5 12 12"/></svg><h3>Свои люди</h3><p>Небольшие группы единомышленников, которые любят океан, движение и путешествия.</p></div>
  </div>
   <p class="quote rv">«Серфинг давно стал для нас способом видеть мир»</p>
+</div></section>
+
+<section class="band" id="who"><div class="wrap">
+ <p class="kick rv">/ для кого</p>
+ <h2 class="rv">Кэмп для тебя, если&nbsp;ты…</h2>
+ <div class="who">
+  <article class="wc big rv"><img src="img/a-2188.jpg" alt="Группа кэмпа на пляже на закате" loading="lazy"><div class="wt">
+   <span class="pill">чаще всего спрашивают</span>
+   <h3>Едешь один</h3>
+   <p>Больше всего боятся именно этого: «никого не знаю». В кэмпе ты живёшь, тренируешься и ездишь по стране вместе с группой, так что знакомиться специально не придётся. Группы небольшие, и тренер знает каждого по имени.</p>
+   <button type="button" class="wl" data-act="solo">Расскажите про группу →</button></div></article>
+  <article class="wc rv" style="--d:.06s"><img src="img/a-2198.jpg" alt="Урок серфинга на берегу" loading="lazy"><div class="wt">
+   <h3>Никогда не стоял на доске</h3>
+   <p>В Корею и на Хайнань можно с нуля: волну в бассейне настраивают под тебя, а каждую попытку разбираем на видео.</p>
+   <button type="button" class="wl" data-act="lvl1">Кэмпы для новичков →</button></div></article>
+  <article class="wc rv" style="--d:.12s"><img src="img/a-2181.jpg" alt="Видеоразбор на вилле" loading="lazy"><div class="wt">
+   <h3>Катаешься, но застрял</h3>
+   <p>Видеоразбор показывает то, что не чувствуешь на волне. Сразу понятно, что мешает прогрессу и над чем работать.</p>
+   <button type="button" class="wl" data-act="lvl4">Подобрать кэмп →</button></div></article>
+  <article class="wc rv" style="--d:.06s"><img src="img/a-1663.jpg" alt="Пара в ханбоках в Сеуле" loading="lazy" style="object-position:50% 60%"><div class="wt">
+   <h3>Едешь вдвоём</h3>
+   <p>Серф, новая страна и вечера у океана на двоих. Кататься можно на разном уровне: в вейвпуле волну подстраивают под каждого.</p>
+   <button type="button" class="wl" data-act="pair">Хотим вдвоём →</button></div></article>
+  <article class="wc rv" style="--d:.12s"><img src="img/a-2165.jpg" alt="Вечер с командой кэмпа" loading="lazy"><div class="wt">
+   <h3>Хочешь своей компанией</h3>
+   <p>На Хайнань, в Корею и на яхту даты открытые. Собирайте друзей, и мы подстроим кэмп под вас.</p>
+   <button type="button" class="wl" data-act="friends">Собрать свою группу →</button></div></article>
+ </div>
 </div></section>
 
 <section class="band" id="moments"><div class="wrap">
@@ -585,6 +629,10 @@ const runMatch=()=>{const v=+mL.value,i=v-1;mO.textContent=LV[i];mW.setAttribute
  lvl.value=v;drawL()};
 mL.addEventListener('input',runMatch);
 mList.addEventListener('click',e=>{const li=e.target.closest('li');if(!li)return;const c=camps.find(x=>plain(x.title)===li.querySelector('b').textContent);if(c)openCamp(c.id)});
+const MSG={solo:'Еду один. Расскажите, пожалуйста, про группу и кто обычно едет.',pair:'Хотим поехать вдвоём.',friends:'Хотим поехать своей компанией, нас ... человек.'};
+$('#who').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;
+ if(a==='lvl1'||a==='lvl4'){mL.value=a==='lvl1'?1:4;runMatch();document.getElementById('match').scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});return}
+ const fm=$('#fm');fm.value=MSG[a];document.getElementById('contact').scrollIntoView({behavior:RM?'auto':'smooth'});setTimeout(()=>$('#fn').focus({preventScroll:true}),RM?0:700)});
 $('#mGo').addEventListener('click',()=>{const first=camps.find(c=>FIT[c.id][+mL.value-1]);if(first)$('#ft').value=plain(first.title);document.getElementById('contact').scrollIntoView({behavior:RM?'auto':'smooth'})});
 const lvl=$('#lvl'),lo=$('#lvlOut'),lw=$('#lvlWave');
 const drawL=()=>{const v=+lvl.value;lw.setAttribute('d',waveD(v));lo.textContent=LV[v-1]};
