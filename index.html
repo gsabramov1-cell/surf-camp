@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Серф-кэмпы Сергея и Лолиты</title>
-<meta name="description" content="Серф-кэмпы с Сергеем и Лолитой: Ломбок и Гили, Хайнань, Южная Корея, G-Land на Яве, яхт-трип.">
+<meta name="description" content="Серф-кэмпы с тренером Сергеем Болговым: Ломбок и Гили, Хайнань, Южная Корея, G-Land, яхт-трип. Небольшие группы, видеоразбор, можно с нуля.">
 <meta name="theme-color" content="#0d2a30">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
@@ -122,7 +122,7 @@ header.solid{background:rgba(235,227,212,.86);backdrop-filter:blur(14px) saturat
 .filters button{border:1.5px solid rgba(13,42,48,.2);background:transparent;border-radius:999px;padding:0 18px;min-height:44px;font:600 14px Manrope,sans-serif;cursor:pointer;color:var(--ink);transition:all .2s}
 .filters button[aria-pressed=true]{background:var(--ocean);border-color:var(--ocean);color:var(--foam)}
 .camps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px;margin-top:22px}
-.camp{position:relative;border-radius:26px;overflow:hidden;min-height:500px;color:#fff;display:flex;flex-direction:column;padding:24px;background:var(--ocean2);transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s,scale .4s;isolation:isolate}
+.camp{position:relative;border-radius:26px;overflow:hidden;min-height:540px;color:#fff;display:flex;flex-direction:column;padding:24px;background:var(--ocean2);transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s,scale .4s;isolation:isolate}
 .camp.out{display:none}
 .camp>.im{position:absolute;inset:0;z-index:-2;overflow:hidden}
 .camp>.im img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
@@ -135,6 +135,7 @@ header.solid{background:rgba(235,227,212,.86);backdrop-filter:blur(14px) saturat
 .pill.cd{background:var(--coral);color:#1a0d08;border:0}
 .camp h3{font-size:30px;margin-top:auto}
 .camp .dates{font-size:13px;color:#bfe3df;margin:8px 0 16px}
+.camp .hook{font-size:14.5px;line-height:1.5;margin:-4px 0 16px;color:#e4efec;}
 .camp ul{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;font-size:14px}
 .camp li{display:flex;gap:8px;align-items:center}
 .camp li svg{flex:none;width:20px;height:20px;color:#7fd1cc}
@@ -250,10 +251,10 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
 <section class="hero" id="top">
  <div class="bg" id="heroBg" role="img" aria-label="Океан и серферы на лайнапе"></div>
  <div class="wrap">
-  <span class="chip mono"><span class="dot"></span><span>Бали · <span id="clock">--:--</span> · сейчас в Индонезии</span></span>
+  <span class="chip mono"><span class="dot"></span><span>Сейчас на Бали <span id="clock">--:--</span></span></span>
   <h1 aria-label="Серф-кэмпы"><span class="line" data-split>Серф-</span><span class="line" data-split>кэмпы</span></h1>
   <span class="with hand">с Сергеем и Лолитой</span>
-  <p class="sub">Небольшие группы, тренер с 2017 года и видеоразбор каждой сессии. Ломбок, Хайнань, Корея, G-Land и яхта.</p>
+  <p class="sub">Десять дней у океана в небольшой группе. Тренировки с тренером, видеоразбор каждой сессии, а между ними — новая страна.</p>
   <div class="row"><a class="btn mag" href="#camps">Выбрать кэмп <span class="ar">→</span></a><a class="btn ghost mag" href="#season">Календарь сезона</a></div>
  </div>
  <svg class="waves" id="waves" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
@@ -275,12 +276,12 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
  <div>
   <p class="kick rv">/ о нас</p>
   <h2 class="rv">Привет, мы Сергей и&nbsp;Лолита</h2>
-  <p class="rv">Мы давно живём в ритме серфинга и путешествий. Нам нравится искать новые волны и смотреть, как места раскрываются через серфинг, людей и собственные ощущения. Со временем это стало для нас способом видеть мир.</p>
-  <p class="rv">Кэмпы ведёт Сергей Болгов. Он дипломированный тренер по сёрфингу с высшим образованием в сфере физкультуры и спорта: ставит программу, проводит тренировки и разбирает каждую сессию на видео. Лолита помогает ему на кэмпах.</p>
+  <p class="rv">Мы давно живём в ритме серфинга и путешествий: ищем новые волны и смотрим, как места раскрываются через серфинг, людей и собственные ощущения. Кэмпы — наш способ собрать всё, что вдохновляет, в один маршрут и разделить его с тобой.</p>
+  <p class="rv">Кэмпы ведёт Сергей Болгов — дипломированный тренер по серфингу с высшим образованием в области физической культуры и спорта. Он составляет программу, проводит тренировки и разбирает каждую сессию. Лолита помогает ему на кэмпах.</p>
   <div class="stats rv">
-   <div><b data-count="2002">2002</b><span>на доске с</span></div>
-   <div><b data-count="2017">2017</b><span>тренирует с</span></div>
-   <div><b data-count="5">5</b><span>направлений в сезоне</span></div>
+   <div><b data-count="2002">2002</b><span>Сергей встал на доску</span></div>
+   <div><b data-count="2017">2017</b><span>начал тренировать</span></div>
+   <div><b data-count="5">5</b><span>направлений в этом сезоне</span></div>
   </div>
   <div class="insta rv"><a href="https://instagram.com/sergio_the_surfer">@sergio_the_surfer ↗</a><a href="https://instagram.com/lolalugovskaya">@lolalugovskaya ↗</a></div>
  </div>
@@ -289,7 +290,7 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
 <section class="band" id="season" style="padding-top:0"><div class="wrap">
  <p class="kick rv">/ сезон 26–27</p>
  <h2 class="rv">Календарь сезона</h2>
- <p class="rv" style="color:var(--mute);max-width:60ch;margin:0">Нажми на полосу, чтобы открыть программу. Штриховкой отмечены кэмпы с открытыми датами: их собираем под твою группу.</p>
+  <p class="rv" style="color:var(--mute);max-width:60ch;margin:0">Нажми на полосу, чтобы открыть программу. Полосатые — кэмпы с открытыми датами: соберём группу под тебя и твоих друзей.</p>
  <div class="season rv" id="seasonBox"><div class="inner">
   <div class="months" id="months"></div>
   <div class="lanes" id="lanes"></div>
@@ -315,12 +316,12 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
  <p class="kick rv">/ почему с нами</p>
  <h2 class="rv">Не тур, а&nbsp;<span class="co">серф-кэмп</span></h2>
  <div class="why">
-  <div class="rv" style="--d:.0s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="12" width="30" height="24" rx="4"/><path d="M36 20l8-5v18l-8-5"/><circle cx="21" cy="24" r="5"/></svg><h3>Видеоразбор</h3><p>Снимаем сессии на камеру и дрон, а потом разбираем каждый проезд.</p></div>
-  <div class="rv" style="--d:.08s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 30c6-10 14-10 20 0s14 10 20 0"/><path d="M4 38c6-6 14-6 20 0s14 6 20 0"/><circle cx="34" cy="12" r="5"/></svg><h3>Новые места</h3><p>Маршруты, которые мы сами любим: от вейвпулов Азии до индонезийских рифов.</p></div>
-  <div class="rv" style="--d:.16s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="20" width="36" height="8" rx="4"/><circle cx="12" cy="34" r="4"/><circle cx="36" cy="34" r="4"/><path d="M14 14c6-4 14-4 20 0"/></svg><h3>Серф-скейт и суша</h3><p>Отрабатываем технику без воды, делаем растяжку и слушаем лекции.</p></div>
-  <div class="rv" style="--d:.24s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="16" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M4 40c0-7 5-12 12-12s12 5 12 12M24 34c2-4 5-6 8-6 7 0 12 5 12 12"/></svg><h3>Свои люди</h3><p>Небольшие группы единомышленников, которым близок активный образ жизни.</p></div>
+  <div class="rv" style="--d:.0s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="12" width="30" height="24" rx="4"/><path d="M36 20l8-5v18l-8-5"/><circle cx="21" cy="24" r="5"/></svg><h3>Видеоразбор</h3><p>Снимаем каждую сессию, а потом вместе разбираем проезды. Ты сразу видишь, что получается и что поправить.</p></div>
+  <div class="rv" style="--d:.08s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 30c6-10 14-10 20 0s14 10 20 0"/><path d="M4 38c6-6 14-6 20 0s14 6 20 0"/><circle cx="34" cy="12" r="5"/></svg><h3>Новые места</h3><p>Возим туда, куда хочется вернуться: от вейвпулов Азии до волн Индонезии.</p></div>
+  <div class="rv" style="--d:.16s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="20" width="36" height="8" rx="4"/><circle cx="12" cy="34" r="4"/><circle cx="36" cy="34" r="4"/><path d="M14 14c6-4 14-4 20 0"/></svg><h3>Техника на суше</h3><p>Серф-скейт, растяжка, подводящие упражнения и лекции. Навык закрепляется и вне воды.</p></div>
+  <div class="rv" style="--d:.24s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="16" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M4 40c0-7 5-12 12-12s12 5 12 12M24 34c2-4 5-6 8-6 7 0 12 5 12 12"/></svg><h3>Свои люди</h3><p>Небольшие группы единомышленников, которые любят океан, движение и путешествия.</p></div>
  </div>
- <p class="quote rv">«Ищем новые волны и смотрим, как места раскрываются через серфинг»</p>
+  <p class="quote rv">«Серфинг давно стал для нас способом видеть мир»</p>
 </div></section>
 
 <section class="band" id="moments"><div class="wrap">
@@ -341,16 +342,16 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
  <p class="kick rv">/ как поехать</p>
  <h2 class="rv">Четыре шага до волны</h2>
  <ol class="steps">
-  <li class="rv" style="--d:0s"><span class="n">1</span><b>Пиши нам</b><span>Заполни форму ниже или напиши в Telegram или WhatsApp.</span></li>
-  <li class="rv" style="--d:.08s"><span class="n">2</span><b>Подберём формат</b><span>Учтём твой уровень катания, выберем пакет и жильё.</span></li>
-  <li class="rv" style="--d:.16s"><span class="n">3</span><b>Предоплата 50%</b><span>После неё место в группе закреплено за тобой.</span></li>
-  <li class="rv" style="--d:.24s"><span class="n">4</span><b>Билеты</b><span>Перелёт в стоимость не входит, его ты покупаешь сам.</span></li>
+  <li class="rv" style="--d:0s"><span class="n">1</span><b>Напиши нам</b><span>Оставь заявку ниже или напиши в Telegram или WhatsApp.</span></li>
+  <li class="rv" style="--d:.08s"><span class="n">2</span><b>Выбери формат</b><span>Подскажем кэмп и пакет под твой уровень катания.</span></li>
+  <li class="rv" style="--d:.16s"><span class="n">3</span><b>Внеси 50%</b><span>После предоплаты место в группе закреплено за тобой.</span></li>
+  <li class="rv" style="--d:.24s"><span class="n">4</span><b>Купи билеты</b><span>Перелёт в стоимость не входит — дальше встречаемся у океана.</span></li>
  </ol>
  <div class="faq">
-  <details><summary>Можно поехать, если я ни разу не стоял на доске?</summary><p>Да, в Южную Корею и на Хайнань можно с нуля: тренировки проходят в бассейне с волной, которую настраивают под твой уровень. По остальным кэмпам напиши, подскажем.</p></details>
-  <details><summary>Что не входит в стоимость?</summary><p>Во все кэмпы не входит перелёт. В Корее, на Хайнане и на Ломбоке не входит питание, кроме завтраков там, где они указаны. На G-Land включено всё, в том числе трёхразовое питание.</p></details>
-  <details><summary>Что если придётся отменить поездку?</summary><p>Предоплату вернём за вычетом стоимости уже забронированного проживания (отеля или виллы).</p></details>
-  <details><summary>Сколько человек в группе?</summary><p>В Корее от 3 до 6 человек, на Хайнань кэмп собирается от 3 человек. <span class="todo">По остальным кэмпам уточнить.</span></p></details>
+  <details><summary>Я ни разу не стоял на доске. Мне можно?</summary><p>Да. В Корею и на Хайнань можно приехать с нуля: тренировки идут в бассейне с волной, которую настраивают под твой уровень. Про остальные кэмпы напиши — подскажем.</p></details>
+  <details><summary>Что не входит в стоимость?</summary><p>Перелёт — во всех кэмпах. В Корее, на Хайнане и на Ломбоке также не входит питание, кроме завтраков там, где они указаны. На G-Land включено всё, даже трёхразовое питание.</p></details>
+  <details><summary>Что будет, если я не смогу поехать?</summary><p>Вернём предоплату за вычетом стоимости уже забронированного жилья.</p></details>
+  <details><summary>Сколько человек в группе?</summary><p>В Корее — от 3 до 6, на Хайнане — от 3. Небольшая группа значит больше внимания тренера каждому. <span class="todo">По остальным кэмпам уточнить.</span></p></details>
  </div>
 </div></section>
 
@@ -358,7 +359,7 @@ dialog::backdrop{background:rgba(6,20,23,.72);backdrop-filter:blur(6px)}
  <div>
   <p class="kick rv">/ заявка</p>
   <h2 class="rv">Погнали <span class="co">за&nbsp;волнами</span></h2>
-  <p class="rv" style="color:#a9c4c0;max-width:46ch">Оставь контакт, и Сергей напишет тебе: расскажет о датах, свободных местах и подберёт пакет под твой уровень.</p>
+  <p class="rv" style="color:#a9c4c0;max-width:46ch">Оставь контакт — напишем, расскажем о свободных местах и подберём кэмп под твой уровень.</p>
   <div class="direct rv">
    <a href="https://t.me/" class="todo"><span><small>Telegram для записи</small>@username</span><span>↗</span></a>
    <a href="https://wa.me/" class="todo"><span><small>WhatsApp</small>+62 …</span><span>↗</span></a>
@@ -400,24 +401,24 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,HOVER=matchMedia
 const T=s=>`<span class="todo">${s}</span>`;
 /* данные кэмпов: start/end — для календаря и отсчёта; m0/m1 — месяцы сезона (0 = ноябрь 2026) */
 const camps=[
- {id:'lombok',img:'lombok.jpg',tag:'Новый год',title:'Ломбок + Гили',dates:'28 дек — 8 янв',start:'2026-12-28',m:[1.87,2.26],f:['ocean','fixed'],days:'12 дней',place:'Бали → Ломбок → Гили',group:T('группа?'),level:T('уровень?'),price:'$2 500',
-  text:'Островной роуд-трип с дикими пляжами, волнами, хорошей компанией и Новым годом на вилле над океаном.',
-  plan:['26–27 декабря: прилёт на Бали, 27-го знакомимся и обсуждаем планы','28 декабря: ночью на микроавтобусе едем на паром до Ломбока (около 5 часов в пути)','29 декабря – 2 января: Экас, дом на скале с бассейном и видом на спот. Серфинг, йога, Новый год на вилле','2–4 января: Гили, где нет машин. Прозрачная вода, черепахи, закаты','4–7 января: серф-интенсив в бухте Герупук с видеоразборами','8 января: возвращение на Бали'],
+ {id:'lombok',hook:'Новый год на вилле над океаном, черепахи на Гили и серф-интенсив в Герупуке.',img:'lombok.jpg',tag:'Новый год',title:'Ломбок + Гили',dates:'28 дек — 8 янв',start:'2026-12-28',m:[1.87,2.26],f:['ocean','fixed'],days:'12 дней',place:'Бали → Ломбок → Гили',group:T('группа?'),level:T('уровень?'),price:'$2 500',
+  text:'Новый год на вилле над океаном, дикие пляжи Ломбока, черепахи на Гили и серф-интенсив в бухте Герупук.',
+  plan:['26–27 декабря — прилёт на Бали. 27-го знакомимся и обсуждаем планы','28 декабря — ночью выезжаем к парому на Ломбок, дорога около 5 часов','29 декабря — 2 января — Экас: дом на скале с бассейном и видом на спот. Серфинг, йога и Новый год на вилле','2–4 января — Гили: острова без машин, прозрачная вода, черепахи и закаты','4–7 января — серф-интенсив в бухте Герупук с видеоразборами','8 января — возвращение на Бали'],
   inc:['6 серф-сессий с видеосъёмкой','6 свободных серф-сессий с тренером','3 занятия серф-скейтом, 3 занятия йогой','2 съёмки с дрона, 4 съёмки на камеру','Видеоразборы, лекции и практика на суше','Проживание и завтраки','Паром Бали – Ломбок – Гили – Ломбок – Бали','Лодка до спотов'],out:['Перелёт до Бали','Обеды и ужины']},
- {id:'hainan',img:'hainan.jpg',tag:'Вейвпул',title:'Хайнань',dates:'даты под запрос',open:1,m:[0,11],f:['zero','pool'],days:'9 дней',place:'Ваньнин, Китай',group:'от 3 человек',level:'можно с нуля',price:'от $2 500',
-  text:'Столица китайского серфинга. Тренируемся в бассейне Perfect Swell, где волну настраивают под твой уровень, и сами катаемся в море.',
-  plan:['6 серф-тренировок в бассейне: левые и правые волны, 1 волна = 1 человек','4 тренировки на серф-скейте','Самостоятельный серфинг в море','Ежедневная растяжка и лекции'],
-  inc:['Проживание и завтраки','6 серф-тренировок в бассейне','4 тренировки на серф-скейте','Доска, цинк, лайкра','Видео и разбор каждой сессии','Аудиосопровождение через наушник','Растяжка, подводящие упражнения, лекции'],out:['Перелёт','Обеды и ужины','Дополнительное занятие: $130'],
-  note:'$2 500 при проживании в отеле в 20 минутах пешком от комплекса, $2 800 в отеле на территории с видом на бассейн. Цена за одноместное размещение.'},
- {id:'korea',img:'korea.jpg',tag:'Explore Seoul',title:'Южная Корея',dates:'май и сентябрь 2027',open:1,m:[6.05,6.95,10.05,10.95],f:['zero','pool'],days:'10 дней',place:'Сеул',group:'3–6 человек',level:'можно с нуля',price:'от $2 150',
-  text:'Тренировки в вейвпуле с длинной идеальной волной, а в выходные дни Сеул: ханоки, дворцы, Сонсу-дон, рынки и кофейни.',
-  plan:['День 1: приезд, заселение в апартаменты, закупаемся в местном маркете','Дни 2, 3, 5, 6, 8, 9: растяжка, серф-скейт, серф на волне, видеоанализ','Дни 4 и 7: историческая часть Сеула, шопинг и гастрономия','День 10: отъезд'],
-  inc:['Апартаменты с кухней в 5 минутах от парка','«Базовый» ($2 150): 6 серф-тренировок','«Спортивный» ($2 850): 12 серф-тренировок','6 тренировок по серф-скейту, растяжка','Съёмка и видеоразбор всех тренировок','Доска и аренда волны','Трансфер из аэропорта и обратно','Оформление визы'],out:['Перелёт','Питание','Доп. тренировки (можно купить на месте)']},
- {id:'gland',img:'',tag:'Всё включено',title:'G-Land, Ява',dates:'18 — 28 июля 2027',start:'2027-07-18',m:[8.55,8.9],f:['ocean','fixed'],days:'~10 дней',place:'Ява, Индонезия',group:T('группа?'),level:T('уровень?'),price:T('цена?'),
-  text:'Проживание, трёхразовое питание и программа включены, оплатить нужно только дорогу.',
+ {id:'hainan',hook:'Вейвпул Perfect Swell в столице китайского серфинга.',img:'hainan.jpg',tag:'Вейвпул',title:'Хайнань',dates:'даты под запрос',open:1,m:[0,11],f:['zero','pool'],days:'9 дней',place:'Ваньнин, Китай',group:'от 3 человек',level:'можно с нуля',price:'от $2 500',
+  text:'Вейвпул Perfect Swell в Ваньнине — столице китайского серфинга. Волну настраивают под твой уровень, поэтому сюда можно приехать с нуля.',
+  plan:['6 тренировок в бассейне с левыми и правыми волнами: одна волна — один райдер','4 тренировки на серф-скейте','Свободный серфинг в море','Растяжка и лекции каждый день'],
+  inc:['Проживание и завтраки','6 серф-тренировок в бассейне','4 тренировки на серф-скейте','Доска, цинк, лайкра','Видео и разбор каждой сессии','Аудиосопровождение через наушник','Растяжка, подводящие упражнения и лекции'],out:['Перелёт','Обеды и ужины','Дополнительное занятие: $130'],
+  note:'$2 500 — при проживании в отеле в 20 минутах пешком от комплекса, $2 800 — в отеле на территории комплекса с видом на бассейн. Цены указаны за одноместное размещение.'},
+ {id:'korea',hook:'Вейвпул с 15–20 волнами за сессию и Сеул в дни отдыха.',img:'korea.jpg',tag:'Explore Seoul',title:'Южная Корея',dates:'май и сентябрь 2027',open:1,m:[6.05,6.95,10.05,10.95],f:['zero','pool'],days:'10 дней',place:'Сеул',group:'3–6 человек',level:'можно с нуля',price:'от $2 150',
+  text:'Вейвпул с волной под любой уровень: 15–20 волн за сессию, и каждая только твоя. А в дни отдыха — Сеул: дворцы, ханоки, Сонсу-дон, рынки и кофейни.',
+  plan:['День 1 — приезд, заселение и первый поход в местный маркет','Дни 2, 3, 5, 6, 8, 9 — растяжка, серф-скейт, серф на волне и видеоразбор','Дни 4 и 7 — исторический Сеул, шопинг и гастрономия','День 10 — отъезд'],
+  inc:['Новые апартаменты с кухней в 5 минутах пешком от места тренировок','«Базовый» ($2 150): 6 серф-тренировок','«Спортивный» ($2 850): 12 серф-тренировок','6 тренировок на серф-скейте и растяжка','Съёмка и видеоразбор всех тренировок','Доска и аренда волны','Трансфер из аэропорта и обратно','Оформление визы'],out:['Перелёт','Питание','Дополнительные тренировки — можно докупить на месте']},
+ {id:'gland',hook:'Всё включено, кроме перелёта: жильё, трёхразовое питание и программа.',img:'',tag:'Всё включено',title:'G-Land, Ява',dates:'18 — 28 июля 2027',start:'2027-07-18',m:[8.55,8.9],f:['ocean','fixed'],days:'~10 дней',place:'Ява, Индонезия',group:T('группа?'),level:T('уровень?'),price:T('цена?'),
+  text:'Один из самых известных спотов Индонезии в формате «всё включено»: жильё, трёхразовое питание и программа. С тебя только билеты.',
   plan:[T('Программа по дням')],inc:['Проживание','Трёхразовое питание',T('Тренировки, трансферы, съёмка?')],out:['Перелёт']},
- {id:'yacht',img:'boat.jpg',tag:'Круглый год',title:'Яхт-трип',dates:'даты под запрос',open:1,m:[0,11],f:['ocean'],days:T('длительность?'),place:T('регион?'),group:T('группа?'),level:T('уровень?'),price:T('цена?'),
-  text:'Путешествие по серф-спотам на яхте. Маршрут и даты собираем под вашу компанию.',plan:[T('Маршрут и формат')],inc:[T('Что входит')],out:['Перелёт']}
+ {id:'yacht',hook:'От спота к споту на яхте. Маршрут — под вашу компанию.',img:'boat.jpg',tag:'Круглый год',title:'Яхт-трип',dates:'даты под запрос',open:1,m:[0,11],f:['ocean'],days:T('длительность?'),place:T('регион?'),group:T('группа?'),level:T('уровень?'),price:T('цена?'),
+  text:'Серф-трип на яхте от спота к споту. Маршрут и даты соберём под вашу компанию.',plan:[T('Маршрут и формат')],inc:[T('Что входит')],out:['Перелёт']}
 ];
 const plain=s=>s.replace(/<[^>]+>/g,'');
 const daysTo=d=>Math.ceil((new Date(d+'T00:00:00+08:00')-Date.now())/864e5);
@@ -469,6 +470,7 @@ list.innerHTML=camps.map(c=>`<article class="camp" data-f="${c.f.join(' ')} all"
  <div class="im">${c.img?`<img src="img/${c.img}" alt="">`:`<div class="ph"></div><div class="phl todo">фото G-Land</div>`}</div><span class="glare"></span>
  <div class="top"><span class="pill">${c.tag}</span>${cdLabel(c)}</div>
  <h3>${c.title}</h3><p class="dates mono">${c.dates}</p>
+ <p class="hook">${c.hook}</p>
  <ul>${ic('cal',c.days)}${ic('pin',c.place)}${ic('ppl',c.group)}${ic('wave',c.level)}</ul>
  <div class="foot"><span class="price">${c.price}</span><button class="more" type="button" data-id="${c.id}">Программа</button></div></article>`).join('');
 list.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)openCamp(b.dataset.id)});
@@ -488,7 +490,7 @@ function openCamp(id){const c=camps.find(x=>x.id===id);
  <h4>Программа</h4><ol>${li(c.plan)}</ol>
  <div class="cols"><div><h4>Входит</h4><ul>${li(c.inc)}</ul></div><div><h4>Отдельно</h4><ul>${li(c.out)}</ul></div></div>
  ${c.note?`<p style="color:var(--mute);font-size:15px;margin-top:18px">${c.note}</p>`:''}
- <p style="color:var(--mute);font-size:15px">Для брони нужна предоплата 50%. При отмене возвращаем её за вычетом стоимости проживания.</p>
+ <p style="color:var(--mute);font-size:15px">Чтобы забронировать место, внеси предоплату 50%. Если не сможешь поехать, вернём её за вычетом стоимости жилья.</p>
  <a class="btn" href="#contact" data-pick="${c.id}" style="margin-top:10px">Хочу на этот кэмп <span class="ar">→</span></a></div>`;
  dlg.showModal()}
 dlg.addEventListener('click',e=>{const p=e.target.closest('[data-pick]');if(p){$('#ft').value=plain(camps.find(c=>c.id===p.dataset.pick).title);dlg.close()}
